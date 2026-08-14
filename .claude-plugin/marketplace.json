@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "yuri-copy-skills",
+  "description": "Skills de copywriting e resposta direta do Yuri Branco para Claude Code",
+  "owner": {
+    "name": "Yuri Branco"
+  },
+  "plugins": [
+    {
+      "name": "ba",
+      "description": "Breakthrough Advertising (Eugene Schwartz) como skill do Claude Code — diagnostica desejo de massa, nível de consciência e estágio de sofisticação antes de escrever a primeira linha de copy.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "Yuri Branco"
+      }
+    }
+  ]
+}

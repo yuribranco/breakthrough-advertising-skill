@@ -1,0 +1,12 @@
+{
+  "name": "ba",
+  "description": "Breakthrough Advertising (Eugene Schwartz) as a Claude Code skill. Diagnoses mass desire, awareness level and sophistication stage before writing a single line of copy — then picks the angle, the headline operation and the body-copy technique that actually fit the market.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Yuri Branco"
+  },
+  "homepage": "https://github.com/yuribranco/breakthrough-advertising-skill",
+  "repository": "https://github.com/yuribranco/breakthrough-advertising-skill",
+  "license": "MIT",
+  "keywords": ["copywriting", "direct-response", "schwartz", "breakthrough-advertising", "vsl", "ads", "marketing"]
+}
